@@ -19,12 +19,12 @@ A real-time monitoring system for solar and wind microgrid installations in rura
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/[your-username]/solar-wind-microgrid.git
+git clone https://github.com/ark1121-sys/app.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd solar-wind-microgrid
+cd app
 ```
 
 3. Serve the application (using Python's built-in HTTP server or any other web server):
@@ -46,7 +46,7 @@ You can deploy this application using GitHub Pages for free hosting. After pushi
 3. Select your main branch as the source
 4. Save the settings
 
-Your application will be available at: `https://[your-username].github.io/solar-wind-microgrid/`
+Your application will be available at: `https://ark1121-sys.github.io/app/`
 
 ## Technologies Used
 
